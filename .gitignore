@@ -1,0 +1,113 @@
+############################
+# PYTHON / DJANGO
+############################
+
+# Virtualenv
+venv/
+.env/
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Migrations cache
+**/migrations/*.pyc
+
+# Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+############################
+# DJANGO SECRET FILES
+############################
+.env
+.env.local
+.env.production
+
+############################
+# NODE / REACT NATIVE
+############################
+
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Expo
+.expo/
+.expo-shared/
+
+# Metro
+.metro-cache/
+
+# React Native build
+android/app/build/
+ios/build/
+ios/Pods/
+
+# React Native env
+.env
+.env.*
+
+# Cache
+.cache/
+.tmp/
+
+############################
+# ANDROID
+############################
+*.keystore
+*.jks
+android/.gradle/
+android/local.properties
+
+############################
+# IOS
+############################
+*.xcworkspace
+*.xcuserstate
+*.xcuserdata/
+DerivedData/
+
+############################
+# OS FILES
+############################
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+############################
+# EDITORS / IDEs
+############################
+.vscode/
+.idea/
+*.swp
+*.swo
+
+############################
+# GIT
+############################
+*.orig
+*.rej
+
+############################
+# DOCKER (se usar depois)
+############################
+docker-compose.override.yml
